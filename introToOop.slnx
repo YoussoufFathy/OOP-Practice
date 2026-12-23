@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="DeveloperExample/DeveloperExample.csproj" />
   <Project Path="introToOop/introToOop.csproj" />
+  <Project Path="Properties/Properties.csproj" />
   <Project Path="RectangleExample/RectangleExample.csproj" />
 </Solution>
