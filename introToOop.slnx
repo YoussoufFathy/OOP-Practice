@@ -3,4 +3,5 @@
   <Project Path="introToOop/introToOop.csproj" />
   <Project Path="Properties/Properties.csproj" />
   <Project Path="RectangleExample/RectangleExample.csproj" />
+  <Project Path="RectangleWithProperties/RectangleWithProperties.csproj" />
 </Solution>
