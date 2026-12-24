@@ -6,6 +6,25 @@
         {
             length = 1;
             width = 1;
+            Console.WriteLine("Default constructor called. Length and width set to 1.");
+        }
+        public Rectangle(double Length)
+        {
+            this.length = Length;
+            width = 1;
+            Console.WriteLine("Parameterized constructor called. Width set to 1.");
+        }
+        public Rectangle(double Length, double Width)
+        {
+            this.length = Length;
+            this.width = Width;
+            Console.WriteLine("Parameterized constructor called. Length and width set.");
+        }
+        public Rectangle(Rectangle values)
+        {
+            this.length = values.length;
+            this.width = values.width;
+            Console.WriteLine("Copy constructor called. Length and width copied.");
         }
         public double length { get; set; }
         double _width;
@@ -43,21 +62,26 @@
                 myRectangle.CalculateArea();
                 myRectangle.CalculatePerimeter();
 
-                Rectangle myRectangle2 = new Rectangle();
-                Console.WriteLine("Enter the length of the rectangle:");
-                myRectangle2.length = Convert.ToDouble(Console.ReadLine());
+                Rectangle myRectangle2 = new Rectangle(5);
                 Console.WriteLine("Enter the width of the rectangle:");
                 myRectangle2.width = Convert.ToDouble(Console.ReadLine());
                 myRectangle2.CalculateArea();
                 myRectangle2.CalculatePerimeter();
 
-                Rectangle myRectangle3 = new Rectangle();
-                Console.WriteLine("Enter the length of the rectangle:");
-                myRectangle3.length = Convert.ToDouble(Console.ReadLine());
-                Console.WriteLine("Enter the width of the rectangle:");
-                myRectangle3.width = Convert.ToDouble(Console.ReadLine());
+                Rectangle myRectangle3 = new Rectangle(4, 6);
                 myRectangle3.CalculateArea();
                 myRectangle3.CalculatePerimeter();
+
+                Rectangle myRectangle4 = new Rectangle(myRectangle);
+                myRectangle4.CalculateArea();
+                myRectangle4.CalculatePerimeter();
+
+                myRectangle=new Rectangle();
+                myRectangle.length = 10;
+                myRectangle.width = 5;
+                Console.WriteLine($"Area of myRectangle: {myRectangle.CalculateArea()}");
+                Console.WriteLine($"Perimeter of myRectangle: {myRectangle.CalculatePerimeter()}");
+
 
             }
         }
