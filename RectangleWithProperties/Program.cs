@@ -49,6 +49,11 @@
         {
             return 2 * (length + width);
         }
+        ~Rectangle ()
+        {
+            width=0;
+            length = 0;
+        }
         internal class Program
         {
             static void Main(string[] args)
